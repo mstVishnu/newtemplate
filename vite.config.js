@@ -12,7 +12,7 @@ export default defineConfig({
     host: true, // or '0.0.0.0'
     port: process.env.PORT || 4173,
     allowedHosts: [
-      'lead-automation-frontend.onrender.com'
+      'newtemplate-5.onrender.com'
     ]
   }
 })
